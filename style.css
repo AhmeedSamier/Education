@@ -1,0 +1,480 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    width: 100%;
+    padding: 15px 30px;
+    box-shadow: 0 10px 15px rgba(25,25,25,0.1);
+}
+
+.navbar-nav .nav-item .nav-link {
+    color: rgb(5,5,5);
+    transition: all 0.6s ease;
+
+}
+.navbar-nav .nav-item .nav-link:hover {
+    background-color: rgba(255,0,0,0.507);
+    font-size: 18px;
+}
+header {
+    background-color: rgb(240,240,242);
+    margin-top: 50px;
+}
+
+header .container .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+
+header .container .row h1 {
+    font-size: 80px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: rgb(11, 28, 57);
+}
+
+header .container .row p {
+    font-size: 17px;
+    line-height: 1.6;
+    font-weight: 400;
+    color: rgb(33, 32, 37);
+    padding: 30px 0;
+}
+
+header .container .row a {
+    padding: 15px 29px;
+    background: rgb(74,74,75);
+    color: rgb(255,255,255);
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    text-decoration: none;
+}
+
+header .container .row a {
+    background: linear-gradient(to left , #4a4a4b , #4a4a4b) no-repeat;
+    background-size: 0%;
+    background-color: #ff2020;
+    border: none;
+    transition: all 0.5s ease;
+
+}
+
+header .container .row a:hover {
+    background-size: 100%;
+}
+
+.Welcome{
+    background-image: url('images/coll.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin: 1%;
+    padding: 10%;
+}
+.Welcome .container-fluid .row{
+    display: flex;
+    text-align: center;
+  justify-content: center;
+
+}  
+.Welcome .container-fluid .row a {
+    padding: 15px 29px;
+    background: rgb(74,74,75);
+    color: rgb(255,255,255);
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    background: linear-gradient(to left , #4a4a4b , #4a4a4b) no-repeat;
+    background-size: 0%;
+    background-color: #ff2020;
+    border: none;
+    transition: all 0.5s ease;
+}
+
+.Welcome .container-fluid .row a:hover {
+    background-size: 100%;
+    background-color: rgba(255,0,0,0.507);
+    font-size: 18px;
+}
+.Welcome .container-fluid .row h1{
+    font-size: 80px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: rgb(0, 0, 0);
+}
+.Welcome .container-fluid .row p{
+    font-size: 25px;
+    line-height: 1.6;
+    font-weight: 1000;
+    color: rgb(0, 0, 0);
+    padding: 30px 0;
+}
+.service-card {
+    margin: 1rem;
+    transition: transform.3s;
+  }
+  
+  .service-card:hover {
+    transform: scale(1.05);
+  }
+  
+ 
+   .service-card .card-body {
+    padding: 1.25rem;
+  }
+  .service-card .card-body h5 {
+    font-size: 1.25rem;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .SERVICES {
+    padding: 30px 0;
+}
+.SERVICES .heading {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.SERVICES .heading h2 {
+    color: #000;
+    font-size: 48px;
+    font-family: 700;
+    line-height: 1;
+    margin-bottom: 17px;
+    padding-top: 30px;
+}
+
+.SERVICES .heading p {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: #777;
+    font-size: 16px;
+    padding-bottom: 30px;
+}
+
+.SERVICES .box {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.SERVICES .smart {
+    position: relative;
+    border-bottom: 3px solid #f81f1f;
+}
+
+.SERVICES .smart img {
+    width: 90%;
+}
+
+.SERVICES .smart i {
+    position: absolute;
+    top: 5%;
+    right: 5%;
+    font-size: 30px;
+}
+
+.SERVICES .smart a {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    background-color: #ff2020;
+    padding: 20px;
+}
+.SERVICES .smart a {
+    opacity: 0;
+    transition: all .5s ease;
+
+}
+
+.SERVICES .smart i {
+    opacity: 0;
+    transition: all .5s ease;
+
+}
+
+.SERVICES .smart:hover i {
+    opacity: 1;
+    transition: all .5s ease;
+}
+
+.SERVICES .smart:hover a {
+    opacity: 1;
+    transition: all .5s ease;
+    padding-bottom: 20px;
+}
+
+.SERVICES .box .text {
+    text-align: center;
+}
+
+.SERVICES .box .text h3 {
+    padding-top: 20px;
+}
+
+.SERVICES .box .text a {
+    text-decoration: none;
+    color: #444444;
+    font-weight: 700;
+    font-size: 27px;
+}
+.SERVICES .box .text p {
+    color: #444444;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 10px 0 20px 0;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  @media (max-width: 767.98px) {
+    .card-img-top {
+      height: 150px;
+    }
+  }
+  
+ /* Style for container */
+ .matarial.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+  }
+  .container:hover {
+    box-shadow: 0 12px 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Style for level header */
+  .container h1,div,p,h5{
+      color: #ff2020;
+      font-weight: 1000;
+  }
+  .level-header {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 20px;
+  }
+  
+  /* Style for semester header */
+  .semester-header {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+  
+  /* Style for course list */
+  .course-list {
+    list-style: none;
+    padding: 0;
+  }
+  
+  /* Style for course item */
+  .course-list li {
+    margin-bottom: 10px;
+  }
+  
+  /* Style for card */
+  .card {
+    border: 1px solid  #ff2020;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Style for card title */
+  .card-title {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  .card:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+  /* Style for credit hours */
+  .credit-hours {
+    font-size: 14px;
+    color: #666;
+  }
+  
+  /* Style for submit button */
+  .btn-primary {
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+    background: linear-gradient(to left , #4a4a4b , #4a4a4b) no-repeat;
+    background-size: 0%;
+    background-color: #ff2020;
+    border: none;
+    transition: all 0.5s ease;
+    
+  }
+  
+  /* Hover effect for submit button */
+  .btn-primary:hover {
+    background-color: #b30000;
+    background-size: 100%;
+  }
+  
+  /* Responsive layout */
+  @media (max-width: 768px) {
+    .container {
+      padding: 10px;
+    }
+    .col-md-6 {
+      width: 100%;
+    }
+  }
+  
+  .footer {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .footer h5 {
+    margin-bottom: 1rem;
+    font-weight: bold;
+  }
+  .footer ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0;
+  }
+  .footer li {
+    margin-bottom: 0.5rem;
+  }
+  .footer a {
+    color: #c5cdd0;
+    text-decoration: none;
+  }
+  .footer a:hover {
+    color: #fff;
+  }
+  .footer .fas {
+    margin-right: 0.5rem;
+  }
+  /************************ Start Media Query *****************************/
+
+@media only screen and (min-width: 0px) and (max-width: 575px){
+  header .container .row {
+      padding: 50px 0px;
+  }
+  header .container .row h1 {
+  font-size: 35px;
+  }
+  header .container .row img {
+      display: none;
+  }
+
+  .popularItems .heading h2{
+      font-size: 33px;
+  }
+  .chooseWatch .row{
+      padding: 0px;
+      margin: 0px;
+  }
+  .chooseWatch .text h2{
+      font-size: 30px;
+  }
+  .chooseWatch img{
+      padding: 30px 0px;
+  }
+}
+
+
+
+@media only screen and (min-width: 576px) and (max-width: 767px){
+  header .container .row h1 {
+  font-size: 35px;
+  }
+  header .container .row img {
+      height:400px ;
+  }
+  .newArrivals .boxes .box a{
+      font-size: 17px;
+  }
+  .popularItems .box .text a{
+      font-size: 17px;
+  }
+  .chooseWatch .row{
+      padding: 0px;
+      margin: 0px;
+  }
+  .chooseWatch .text h2{
+      font-size: 30px;
+  }
+  .chooseWatch img{
+      padding: 30px 0px;
+  }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 991px){
+  header .container .row h1 {
+      font-size: 50px;
+  }
+  header .container .row img {
+      height:500px ;
+  }
+  .newArrivals .boxes .box a{
+      font-size: 17px;
+  }
+  
+  .chooseWatch .text h2{
+      font-size: 30px;
+      margin-bottom: 20px;
+  }
+  .chooseWatch .text p{
+      margin-bottom: 30px;
+  }
+}
+
+
+@media only screen and (min-width: 992px) and (max-width: 1199px){
+  header .container .row h1 {
+      font-size: 60px;
+  }
+  header .container .row img {
+      height:500px ;
+  }
+  .chooseWatch .text h2{
+      font-size: 43px;
+  }
+}
+
+
+@media only screen and (min-width: 1200px) and (max-width: 1550px){
+.service .container .row p{
+
+  width: 70%;
+}
+}
+
+/************************ End Media Query *****************************/
